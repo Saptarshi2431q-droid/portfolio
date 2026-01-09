@@ -36,14 +36,14 @@ export default function Skills() {
       sectionContainer: null, 
     };
 
-    // Initialize the Cloud
+    // Initialize the Cloud with type safety bypass
     if (container) {
+      // @ts-ignore
       TagCloud(container, texts, options);
     }
 
     return () => {
-      // Cleanup if needed (TagCloud doesn't have a robust destroy method, 
-      // but preventing double-load handles most issues)
+      // Cleanup
     };
   }, []);
 
